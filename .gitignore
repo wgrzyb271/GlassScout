@@ -16,3 +16,7 @@ venv/
 .env.*
 !.env.example
 .pytest_cache/
+
+# Local service list (personal LAN addresses)
+data/services.json
+data/services.lock
