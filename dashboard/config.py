@@ -30,21 +30,21 @@ DEFAULT_SERVICES = [
     {
         "id": "adguard", "name": "AdGuard Home", "kind": "DNS / PRIVACY LAYER", "icon": "◌",
         "description": "Network-wide filtering, protected DNS resolution, and transparent traffic policy.",
-        "url": "http://192.168.1.5:3000", "tone": "amber",
+        "url": "http://adguard.home.arpa:3000", "tone": "amber",
     },
     {
         "id": "proxmox", "name": "Proxmox VE", "kind": "VIRTUALIZATION FABRIC", "icon": "◇",
         "description": "A high-density control plane for virtual machines, containers, storage, and cluster tasks.",
-        "url": "https://192.168.1.10:8006", "tone": "violet",
+        "url": "https://proxmox.home.arpa:8006", "tone": "violet",
     },
     {
         "id": "windows", "name": "Windows VM", "kind": "DESKTOP ENVIRONMENT", "icon": "⊞",
         "description": "A dedicated Windows workspace isolated inside the local compute environment.",
-        "url": "http://192.168.1.20:8000", "tone": "blue",
+        "url": "http://windows-vm.home.arpa:8000", "tone": "blue",
     },
     {
         "id": "kali", "name": "Kali Linux", "kind": "SECURITY WORKBENCH", "icon": "◒",
         "description": "A focused security workspace for controlled diagnostics, testing, and network analysis.",
-        "url": "http://192.168.1.30:6080", "tone": "mint",
+        "url": "http://kali.home.arpa:6080", "tone": "mint",
     },
 ]

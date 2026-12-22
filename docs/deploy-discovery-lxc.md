@@ -20,7 +20,7 @@ szyfrowany magazyn kluczy. Dalsze kroki dotyczą aktualizacji istniejącego LXC.
 ## 1. Terminal Maca
 
 ```bash
-scp /private/tmp/glassscout-discovery-upgrade.tar.gz root@192.168.2.90:/tmp/
+scp /private/tmp/glassscout-discovery-upgrade.tar.gz root@<ADRES_LXC>:/tmp/
 ```
 
 ## 2. Proxmox: pve → Shell
@@ -72,7 +72,7 @@ pozwala jej uruchomić, skaner zachowa wyniki HTTP i zapisze komunikat w aktywno
 Otwórz http://dashboard.home:8501 i wybierz **Discover services**:
 
 - Odznacz podsieci i usuń opcjonalną dodatkową podsieć.
-- W **Known service URLs** wpisz `http://192.168.2.1/`.
+- W **Known service URLs** wpisz `http://<ADRES_ROUTERA>/`.
 - Ustaw limit 5 minut.
 - W **Advanced scan settings** zaznacz **Render unresolved pages with a browser**
   po zainstalowaniu Chromium.
